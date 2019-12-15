@@ -32,7 +32,7 @@ Note: I will assume you have a basic understanding of Node.js and npm usage, and
 13. Navigate to the `replays` folder:
   * ![image](https://i.imgur.com/x8MLD9E.png)
 14. You can now make changes in the `replays` folder.
-  * Fetch the contents of `https://github.com/lulzsun/RePlaysTV/tree/master/src` to `replays` to stay up to date with the master branch
+  * Fetch the contents of `https://github.com/lulzsun/RePlaysTV/tree/master/src` to the `replays` folder to stay up to date with the master branch
 15. To run/test the dev client, start it with the command `npm run start` or through here:
   * ![image](https://i.imgur.com/sv61Fkh.png)
 16. You should now be ready for development. Good luck!
