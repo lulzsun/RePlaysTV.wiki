@@ -5,7 +5,7 @@ Before you begin, I recommend using Visual Studio Code as your IDE to keep thing
 2. Navigate to C:\Users\{YOUR USER}\AppData\Local\Plays\
 3. Open the folder with the highest app version (ex: app-3.0.1)
 4. Copy C:\Users\{YOUR USER}\AppData\Local\Plays\app-3.0.1\resources\app.asar to your main project folder.
-5. Extract app.asar. I recommend using [7-zip](https://www.7-zip.org/) and [this plugin](http://www.tc4shell.com/en/7zip/asar/).
+5. Extract app.asar to your main project folder. I recommend using [7-zip](https://www.7-zip.org/) and [this plugin](http://www.tc4shell.com/en/7zip/asar/).
   * ![image](https://i.imgur.com/WLdrYOh.png)
 6. After extracting, you should get something close to this (some files and folders might be missing from the image):
   * ![image](https://i.imgur.com/BYwv7Fv.png)
