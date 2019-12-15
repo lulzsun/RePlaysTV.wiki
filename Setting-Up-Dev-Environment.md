@@ -16,7 +16,6 @@ Note: I will assume you have a basic understanding of Node.js and npm usage, and
 8. Type the command `npm init -f` and hit enter
   * ![image](https://i.imgur.com/roStNj4.png)
 9. Next, type the command `npm install` and hit enter
-10. Next, type the command `npm install -g cross-env` and hit enter
 11. Next, type the command `npm install -g electron-forge` and hit enter
 12. Next, type the command `electron-forge import` and hit enter
 13. It will ask you a couple of questions, answer them accordingly:
@@ -26,7 +25,7 @@ Note: I will assume you have a basic understanding of Node.js and npm usage, and
 
     ? Enter the relative path to your uncompiled main file src/main/main.js
 
-    ? Do you want us to update the "start" script to instead call the electron-forge task "electron-forge start" No
+    ? Do you want us to update the "start" script to instead call the electron-forge task "electron-forge start" Yes
 
 11. Delete the `.cache` folder:
   * ![image](https://i.imgur.com/xKoXFhf.png)
