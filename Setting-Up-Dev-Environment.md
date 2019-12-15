@@ -1,6 +1,8 @@
 If you are wondering how to make modifications to the Replays mod, great! This page will help you get started.
 Before you begin, I recommend using Visual Studio Code as your IDE to keep things simple.
 
+Note: I will assume you have a basic understanding of Node.js and npm usage.
+
 1. Designate a folder to be the main project folder.
 2. Navigate to C:\Users\\{YOUR USER}\AppData\Local\Plays\
 3. Open the folder with the highest app version (ex: app-3.0.1)
