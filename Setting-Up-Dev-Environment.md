@@ -19,7 +19,7 @@ Note: I will assume you have a basic understanding of Node.js and npm usage, and
 11. Next, type the command `npm install -g electron-forge` and hit enter
 12. Next, type the command `electron-forge import` and hit enter
 13. It will ask you a couple of questions, answer them accordingly:
-  * ? WARNING: We will now attempt to import: "F:\main project folder".  This will:\main project folder".  This will involve modifying some files, are you sure you want to continue? Yes
+  * ? WARNING: We will now attempt to import: "F:\main project folder". This will involve modifying some files, are you sure you want to continue? Yes
 
     ? Do you want us to change the "main" attribute of your package.json?  If you If you are currently using babel and pointing to a "build" directory say yes. Yes
 
