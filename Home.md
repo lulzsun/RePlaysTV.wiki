@@ -7,4 +7,4 @@ Welcome to the RePlaysTV wiki!
 
 2. Q. How does it work?
    
-   A. Plays.tv is a Electron app, which is nice because it is easily extract-able and easy to make changes. The installer in short, makes the necessary changes that allows the side-loading of ReplaysTV. Learn more about the installer [here](https://github.com/lulzsun/RePlaysTV/tree/master/installer).
+   A. Plays.tv is an Electron app, which is nice because it is easily extract-able and easy to make changes. The installer in short, makes the necessary changes that allows the side-loading of ReplaysTV. Learn more about the installer [here](https://github.com/lulzsun/RePlaysTV/tree/master/installer).
