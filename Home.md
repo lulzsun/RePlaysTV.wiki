@@ -23,7 +23,11 @@ Most issues where someone is unable to record, or recording becomes interrupted,
 7. Is the game heavily modded, and does removing the mod allow it to record?
 8. Ensure you're on the newest version of Windows 7, 8.1, or 10.
 9. Sometimes Plays may not have installed or updated correctly. You can also try uninstalling the app completely, and then reinstall to see if it helps. 
+10. Check the Problematic Games List & Problematic Software List.
 
+If the questions above do not help you discover the issue to why you cannot record, you're welcome to submit an issue and provide client logs for further debugging.
+
+# Problematic Games List 
 There are also cases where specific games may not record. While it's very difficult to be up to date on every game that may potentially have an issue, here is a list of known games that may have problems recording:
 * Don't Starve Together - Known Bug
 * Brawlhalla - Known Bug
@@ -47,7 +51,8 @@ There are also cases where specific games may not record. While it's very diffic
 * World of Warcraft in DX12 - It may have some issues, but some have reported it working.
 * Ring of Elysium - Requires the Plays app to run elevated as Administrator
 
-Same with certain Software: 
+# Problematic Software List 
+There are also cases where specific software may prevent recording. While it's very difficult to be up to date on every software that may potentially have an issue, here is a list of known software that may cause recording problems:
 * Windows Game DVR
     * GameBar.exe
     * GamePanel.exe
@@ -109,5 +114,3 @@ Same with certain Software:
     * Medal.exe
 * Overwolf
     * Overwolf.exe
-
-If the questions above do not help you discover the issue to why you cannot record, you're welcome to submit an issue and provide client logs for further debugging.
