@@ -7,3 +7,6 @@ Welcome to the RePlaysTV wiki!
 2. Q. How can I contribute?
 
    A. The best way is by fixing issues and making improvements to ReplaysTV. You can find out [how to set up the dev environment here](https://github.com/lulzsun/RePlaysTV/wiki/Setting-Up-Dev-Environment) to get started.
+
+# Common Troubleshooting
+None.
