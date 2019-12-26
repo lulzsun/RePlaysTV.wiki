@@ -25,7 +25,7 @@ Note: I will assume you have a basic understanding of Node.js and npm usage, and
 
     ? Enter the relative path to your uncompiled main file src/main/main.js
 
-    ? Do you want us to update the "start" script to instead call the electron-forge task "electron-forge start" Yes
+    ? Do you want us to update the "start" script to instead call the electron-forge task "electron-forge start" No
 
 11. Delete the `.cache` folder:
   * ![image](https://i.imgur.com/xKoXFhf.png)
