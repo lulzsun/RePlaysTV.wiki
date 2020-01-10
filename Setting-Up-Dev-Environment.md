@@ -1,5 +1,5 @@
-If you are wondering how to make modifications to the Replays mod, great! This page will help you get started.
-Before you begin, I recommend using Visual Studio Code as your IDE to keep things simple.
+If you are interested in making modifications to the Replays mod, this page will help you get started.
+Before you begin, I recommend using Visual Studio Code as your IDE if you are a novice with Node.js and npm.
 
 Note: I will assume you have a basic understanding of Node.js and npm usage, and also have them installed already.
 
